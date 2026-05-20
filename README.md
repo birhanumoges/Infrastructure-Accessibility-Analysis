@@ -481,16 +481,14 @@ Parental_Involvement       ▌                                         <1%
 ├── 📂 data/                            # Data directory
 │   ├── raw/                            # Original 100K × 634 dataset
 │
-├── 📂 notebooks/                       # Jupyter analysis notebooks
-│   ├── 01_EDA.ipynb                    # Exploratory Data Analysis
-│   ├── 02_Feature_Engineering.ipynb    # Stage-based aggregation & encoding
-│   ├── 03_Overall_Avg_Regression.ipynb # Regression Model 1
-│   ├── 04_National_Exam_Regression.ipynb # Regression Model 2
-│   ├── 05_Risk_Classification.ipynb    # At-Risk binary classification
-│   └── 06_Clustering.ipynb             # MiniBatchKMeans segmentation
+├── notebooks/                                # Jupyter analysis notebooks
+│   ├── Students_Performance_Analysis_by_region.ipynb
+│   ├── students_National_exam_analysis.ipynb
+│   ├── students_Overall_Average_Analysis.ipynb
+│   ├── deep_learning_model_for_national_exam.ipynb
+│   ├── make_data_for_powerBI.ipynb
 │   └── Dashboard/
-│       ├── streamlitapp.py                # Interactive streamlit dashboard
-│
+│       └── streamlitapp.py                   # Interactive streamlit dashboard
 ├── 📂 models/                          # Saved trained models
 │   ├── gb_overall_avg.pkl              # Gradient Boosting (Overall Avg)
 │   ├── gb_national_exam.pkl            # Gradient Boosting (Nat'l Exam)
